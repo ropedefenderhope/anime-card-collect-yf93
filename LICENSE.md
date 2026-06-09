@@ -1,4 +1,4 @@
-
+anime card collection Script secure is the best anime card collection Script, featuring esp and no cooldown. Safe and powerful for all your needs.
 
 
 
